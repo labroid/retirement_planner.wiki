@@ -95,6 +95,7 @@ Diagram goes here
 * Time period for future projections should be arbitrary so we can change it; start with 1 month
 
 Data models (thoughts in progress - this will probably become its own section or a data relationship diagram)
+![](https://github.com/labroid/retirement_planner/blob/main/Documentation/DataModel.drawio.svg)
 * Dict of instruments
   * Name: str
   * Broker: str
