@@ -13,17 +13,17 @@ Supported financial instruments
 * Mortgages (PV, interest rate, payment, years remaining)
 * Securities
 * Stocks (shares held, symbol)
-* How to handle dividends? Usually changes cash or shares on reinvestment
+  * How to handle dividends? Usually changes cash or shares on reinvestment
 * Bonds (shares held, symbol, maturity, taxable)
 * Annuities - including retirements, SSA (start date, period, payments/ periods)
 * Lump sum income/expenses (amount, dates)
 * Home sale/purchase
 * Do we trigger auto insurance income on death of a spouse?
 * Periodic income/expenses (amount, periods, start date, end date)
-* Charity
-* Travel
-* Anticipated medical
-* Insurance
+  * Charity
+  * Travel
+  * Anticipated medical
+  * Insurance
 Each of the above also gets attributes of:
 * Institute
 * Account
@@ -32,44 +32,49 @@ Each of the above also gets attributes of:
 * Taxable?
 * Deferred Tax?
 Project lifetime Net Worth, incorporating
-Interest, payments, etc. associated with instrument
-Required Minimum Distributions
-Taxes
+* Interest, payments, etc. associated with instrument
+* Required Minimum Distributions
+* Taxes
 
 ### UX
 Data entered manually via CSV (from spreadsheet) or via database editor
+
 Graphical output of computations
+
 ### Environment
 Jupyter Notebook, Python, possibly adjunct tools (like database viewer).  This implies it needs an installed environment to run - e.g. easy for Paul, maybe not so much for Rhana…
+
 Possible CLI for data entry/analysis
+
 Personal data kept separate from application
+
 ## Target
 All of minimum plus:
 ### Financial
 Monte-carlo projections of
-Interest rates
-Equity returns
-Bond returns
-Automatic updates of listed holdings
+* Interest rates
+* Equity returns
+* Bond returns
+* Automatic updates of listed holdings
 ### UX
-Dashboard-style interface for results
-Maybe inputs via UI, maybe exploratory ‘sliders’ via UI
+* Dashboard-style interface for results
+  * Maybe inputs via UI, maybe exploratory ‘sliders’ via UI
 ### Environment
 Likely still a mix of tools
-Target browser UI for dashboard for no-install accessibility
-Possibly still CLI for data entry
+* Target browser UI for dashboard for no-install accessibility
+* Possibly still CLI for data entry
 ## Stretch
 All of Target goals plus:
 ### Financial
-Monte carlo of end-of-life, or other personal parameters
-Automatic portfolio optimization - or at least a heat map of investment options
-Consideration of investment for beneficiaries
+* Monte carlo of end-of-life, or other personal parameters
+* Automatic portfolio optimization - or at least a heat map of investment options
+* Consideration of investment for beneficiaries
 ### UX
-Forms for data entry
-Data extraction from external sources (e.g. from brokerage reports)
-Interactive analytic tools (e.g. sliders for stock/bond ratios)
+* Forms for data entry
+* Data extraction from external sources (e.g. from brokerage reports)
+* Interactive analytic tools (e.g. sliders for stock/bond ratios)
 ### Environment
-All browser-based UI, likely served from cloud, though maybe local backend
+All browser-based UI, likely served from cloud (local possible - maybe Docker)
 # Architecture
 I propose the following, open to discussion as always:
 
@@ -94,6 +99,9 @@ Data models (thoughts in progress - this will eventually be in Github?)
 
 Data will be interpolated/extrapolated on a monthly basis. 
 Can we get away with simply 12 units per year, or should we use the first/last of the month?
+
+# Architecture diagram
+Goes here
 
 Dict of instruments
 * Name: str
