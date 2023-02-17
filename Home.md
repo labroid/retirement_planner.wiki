@@ -94,21 +94,8 @@ Diagram goes here
 * Financial instruments and processing modules should stateless, and generate results based on provided instrument parameters and date
 * Time period for future projections should be arbitrary so we can change it; start with 1 month
 
-Data models (thoughts in progress - this will probably become its own section or a data relationship diagram)
+Data models (thoughts in progress)
 ![](https://github.com/labroid/retirement_planner/blob/main/Documentation/DataModel.drawio.svg)
-* Dict of instruments
-  * Name: str
-  * Broker: str
-  * Acct #: str
-  * Type
-  * List of holdings
-  * Type
-  * Symbol
-  * Interest rate
-  * Qualified
-  * Taxable
-  * Charitable (e.g. don’t show in Net Worth)
-  * Primary key: Broker:account
 
 Perhaps a Data Flow Diagram as well....
 
