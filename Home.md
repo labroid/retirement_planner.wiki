@@ -94,7 +94,7 @@ Diagram goes here
 * Financial instruments and processing modules should stateless, and generate results based on provided instrument parameters and date
 * Time period for future projections should be arbitrary so we can change it; start with 1 month
 
-Data models (thoughts in progress)
+## Data models (thoughts in progress)
 ![](https://github.com/labroid/retirement_planner/blob/main/Documentation/DataModel.drawio.svg)
 
 Perhaps a Data Flow Diagram as well....
