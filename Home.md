@@ -85,7 +85,7 @@ App architecture likely a MVVM type, as that seems to work well with all these a
 
 
 # Architecture 
-Diagram goes here
+![](https://github.com/labroid/retirement_planner/blob/main/Documentation/Architecture.drawio.svg)
 
 * Pluggable architecture. 
   * If you like working with Classes, we can use abstract base classes to automatically register instruments classes
