@@ -85,6 +85,7 @@ App architecture likely a MVVM type, as that seems to work well with all these a
 
 
 # Architecture 
+<img src="https://github.com/labroid/retirement_planner/blob/main/Documentation/Architecture.drawio.svg">
 ![](https://github.com/labroid/retirement_planner/blob/main/Documentation/Architecture.drawio.svg)
 
 * Pluggable architecture. 
