@@ -8,10 +8,10 @@ These are rough thoughts on features and implementation of a retirement planning
   * Show allocation of assets (Qualified/Unqualified, Asset type (cash, equity, bond...))
   * Show actual vs planned allocation
 * Use lifetime estimation to project retirement position
-* Support a wide array of [financial instruments](#financial-instruments)
+* Support a wide array of [financial vehicles](#financial-vehicles)
 
 * Project lifetime Net Worth, showing all amounts in Net Present Value, incorporating
-  * Interest, payments, etc. associated with instrument
+  * Interest, payments, etc. associated with vehicle
   * Required Minimum Distributions
   * Taxes
 ### UX
@@ -49,8 +49,8 @@ All of Target Feature Set goals plus:
 * Interactive analytic tools (e.g. sliders for stock/bond ratios)
 ### Environment
 * All browser-based UI, likely served from cloud (local possible - maybe Docker)
-## Financial Instruments
-* Supported financial instruments
+## Financial vehicles
+* Supported financial vehicles
   * Simple interest savings (Present Value, interest rate)
   * Mortgages (PV, interest rate, payment, years remaining)
   * Securities
@@ -89,10 +89,10 @@ App architecture likely a MVVM type, as that seems to work well with all these a
 ![](https://github.com/labroid/retirement_planner/blob/main/Documentation/Architecture.drawio.svg)
 
 * Pluggable architecture. 
-  * If you like working with Classes, we can use abstract base classes to automatically register instruments classes
-  * If you like to stay functional, we can register instrument functions with a decorator - your call. I used to use classes heavily, but have been trying to move toward all functional programming lately given the ability to better parallelize and isolate. But I'm flexible
-  * Either way, we will likely use instrument attributes to determine execution order
-* Financial instruments and processing modules should stateless, and generate results based on provided instrument parameters and date
+  * If you like working with Classes, we can use abstract base classes to automatically register vehicles classes
+  * If you like to stay functional, we can register vehicle functions with a decorator - your call. I used to use classes heavily, but have been trying to move toward all functional programming lately given the ability to better parallelize and isolate. But I'm flexible
+  * Either way, we will likely use vehicle attributes to determine execution order
+* Financial vehicles and processing modules should stateless, and generate results based on provided vehicle parameters and date
 * Time period for future projections should be arbitrary so we can change it; start with 1 month
 
 ## Data models (thoughts in progress)
