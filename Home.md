@@ -43,6 +43,9 @@ All of Target Feature Set goals plus:
 * Monte Carlo of end-of-life, or other personal parameters
 * Automatic portfolio optimization - or at least a heat map of investment options
 * Consideration of investment for beneficiaries
+* Include RMD amounts
+* ROTH conversion recommendations?
+* FDIC/SPIC Limits
 ### UX
 * Forms for data entry
 * Data extraction from external sources (e.g. from brokerage reports)
