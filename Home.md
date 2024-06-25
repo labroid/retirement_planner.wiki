@@ -76,6 +76,11 @@ All of Target Feature Set goals plus:
     * Include in Net Worth?
     * Taxable?
     * Deferred Tax?
+## Events
+* Taxes
+* Portfolio Rebalance
+* RMDs
+* Gifting
 # Implementation
 I propose the following, open to discussion as always:
 * Separate data model, UX, analytics, last_user_state
